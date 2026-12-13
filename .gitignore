@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+venv/
+*_venv/
+weights/
+*.pt
+*.pth
+*.dat
+datasets/
+runs/
+wandb/
+decrypted_frames/
+*.mp4

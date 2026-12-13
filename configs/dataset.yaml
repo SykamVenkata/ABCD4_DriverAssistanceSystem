@@ -1,0 +1,8 @@
+# YOLOv8 dataset config. Download "Drowsiness detection for YOLOv8" from Kaggle
+# (see README) and place it under datasets/ with this layout.
+path: datasets/Drowsiness_detection_for_YOLOv8
+train: train/images
+val: valid/images
+test: test/images
+nc: 3
+names: ["drowsiness", "alert", "yawning"]
